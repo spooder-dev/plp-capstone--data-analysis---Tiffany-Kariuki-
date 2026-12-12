@@ -162,6 +162,21 @@ The dataset contains simulated healthcare statistics and does not represent iden
 No personal identifiers were included. All outputs are aggregated at county level to avoid identifying individual patients.
 
 ---
+# Project Workflow
+
+The project follows a complete analytics lifecycle:
+
+1. Data generation and collection
+2. Data quality assessment
+3. Data cleaning and transformation
+4. Exploratory data analysis
+5. SQL-based analysis
+6. Statistical testing
+7. Insight generation and recommendations
+
+The final outputs support evidence-based healthcare resource allocation decisions.
+---
+---
 
 # Author
 
